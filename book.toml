@@ -1,0 +1,13 @@
+[book]
+title = "马江博·政经参考2025：时代洪流中的决策坐标"
+authors = ["马江博"]
+description = "基于马江博2025年度政经参考专栏，系统梳理中国政治经济核心趋势、政策逻辑与个人决策框架的年度参考书籍。"
+language = "zh"
+src = "src"
+
+[output.html]
+theme = "rust"
+default-theme = "light"
+git-repository-url = "https://github.com/syrangg813s7vi-web/majiangbo-political-economic-2025"
+git-repository-icon = "fa-github"
+no-section-label = false
